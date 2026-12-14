@@ -1,6 +1,6 @@
 cask "cctrans" do
-  version "1.0.6"
-  sha256 "548b58d3e7094c94f948462812de55227b5aa48d816330fb1523051d54d88f22"
+  version "1.0.7"
+  sha256 "4d5c933d60c04254b01c9e3e3ffd6539fdcb11a39328932e6e858124ea168c29"
 
   url "https://github.com/kargnas/cctrans/releases/download/v#{version}/CCTrans-v#{version}.dmg"
   name "CCTrans"
